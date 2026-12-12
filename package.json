@@ -1,0 +1,28 @@
+{
+  "name": "swappulse-x402",
+  "version": "1.0.0",
+  "description": "Zero-API-key Base & multi-chain DEX swap quotes (KyberSwap/OpenOcean/ParaSwap), executable calldata builder, ERC20/ERC721 totalSupply & pool liquidity oracle via Base USDC x402 & MCP.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "swappulse-x402": "bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "dex-aggregator",
+    "base-swap-quote",
+    "swap-calldata",
+    "erc20-totalsupply",
+    "pool-liquidity",
+    "kyberswap",
+    "openocean",
+    "mcp",
+    "x402",
+    "usdc",
+    "ai-agent"
+  ],
+  "license": "MIT"
+}

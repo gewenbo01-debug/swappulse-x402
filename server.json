@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.gewenbo01-debug/swappulse-x402",
+  "description": "Zero-key Base & EVM DEX swap quotes, calldata builder, ERC20 totalSupply & liquidity x402 oracle.",
+  "repository": {
+    "url": "https://github.com/gewenbo01-debug/swappulse-x402",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://swappulse.psyverse.fun/mcp"
+    }
+  ]
+}

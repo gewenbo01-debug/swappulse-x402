@@ -1,5 +1,7 @@
 # SwapPulse x402 · Zero-Key Base DEX Swap Quotes, Calldata, ERC-20 totalSupply & Liquidity
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-swappulse-x402-1c827978/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-swappulse-x402-1c827978)
+
 Compare live DEX swap quotes across KyberSwap, OpenOcean, and ParaSwap, assemble slippage-guarded executable calldata, inspect on-chain ERC-20/721 `totalSupply()` via EVM RPC, and audit DexScreener pool liquidity via Base USDC x402 & MCP.
 
 ## Links
